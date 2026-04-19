@@ -1,0 +1,15 @@
+<project>
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.omy</groupId>
+    <artifactId>my-homework</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging> <!-- Indispensable -->
+
+    <modules>
+        <!-- Aquí irán los submódulos más adelante -->
+        <module>proyecto1</module>
+        <module>listing</module>
+        <module>onlinestore_list</module>
+        <module>onlinestore_nolist</module>
+    </modules>
+</project>
